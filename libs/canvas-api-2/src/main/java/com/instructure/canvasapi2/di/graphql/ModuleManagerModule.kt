@@ -33,4 +33,5 @@ class ModuleManagerModule {
     fun provideModuleManager(@DefaultApolloClient apolloClient: ApolloClient): ModuleManager {
         return ModuleManagerImpl(apolloClient)
     }
+
 }
