@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2019 - present Instructure, Inc.
+ * Copyright (C) 2026 - present Instructure, Inc.
  *
  *     Licensed under the Apache License, Version 2.0 (the "License");
  *     you may not use this file except in compliance with the License.
@@ -15,7 +15,7 @@
  *
  */
 
-package com.instructure.student.ui.pages.classic
+package com.instructure.canvas.espresso.common.pages
 
 import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.assertion.ViewAssertions.doesNotExist
@@ -37,7 +37,7 @@ import com.instructure.espresso.page.withParent
 import com.instructure.espresso.page.withText
 import com.instructure.espresso.scrollTo
 import com.instructure.espresso.triggerWorkManagerJobs
-import com.instructure.student.R
+import com.instructure.pandautils.R
 
 class FileChooserPage : BasePage() {
     private val cameraButton by OnViewWithId(R.id.fromCamera)
