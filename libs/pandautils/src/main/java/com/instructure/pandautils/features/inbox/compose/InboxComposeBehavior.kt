@@ -17,4 +17,5 @@ package com.instructure.pandautils.features.inbox.compose
 
 interface InboxComposeBehavior {
     suspend fun shouldHideSendIndividual(): Boolean = false
+    suspend fun suggestQuickReplies(conversationSnippet: String): List<String> = emptyList()
 }
