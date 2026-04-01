@@ -31,9 +31,5 @@ class DefaultDashboardRouter : DashboardRouter {
 
     override fun routeToSyncProgress() = Unit
 
-    override fun routeToManageOfflineContent() = Unit
-
-    override fun routeToCustomizeDashboard() = Unit
-
     override fun restartApp() = Unit
 }
